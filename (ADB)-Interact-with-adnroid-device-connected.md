@@ -9,6 +9,8 @@
 * remove  
 `adb -s 4300f45996cec075 uninstall ***kct/platforms/android/build/outputs/apk/release/kct-signed.apk`
 
+* list all package from the shell  
+`pm list packages -f`
 
 ### shell
 * open a remote shell using adb  
@@ -22,3 +24,4 @@
 
 * quit the shell   
 `exit`
+
