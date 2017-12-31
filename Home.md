@@ -1,6 +1,6 @@
 You will find in this wiki page some notes related to the administration, learning, analysis related of this project
 
-* Close of download the repository  
+* Clone or download the repository  
 `https://github.com/rlasjunies/kct.git`
 
 * Install all the dependencies  
