@@ -14,6 +14,9 @@
 * open a remote shell using adb  
 `adb shell`
 
+* open a remote shell on a specific device  
+`adb -s 4300f45996cec075 shell`
+
 * then list the IP address  
 `ip address`
 
