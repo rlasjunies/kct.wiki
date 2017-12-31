@@ -8,7 +8,7 @@ TODO how to
 * [Publish app on google store](https://github.com/rlasjunies/kct/wiki/Publish-an-app-on-google-play-store)
 
 ### Ionic
-* [command line](https://github.com/rlasjunies/kct/wiki/ionic-command-line/_edit)
+* [command line](https://github.com/rlasjunies/kct/wiki/ionic-command-line)
 
 
 
