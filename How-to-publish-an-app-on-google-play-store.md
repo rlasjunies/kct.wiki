@@ -1,6 +1,3 @@
-// produce a release build  
-`ionic cordova build --release --prod android`
-
 // run the following command bat
 ```
 REM This batch must be run from the folder containing the keystore file
