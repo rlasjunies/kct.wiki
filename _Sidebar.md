@@ -1,4 +1,7 @@
-test
+# How-tos
 
-* test1
-* test 2
+## Android
+* [test](https://github.com/rlasjunies/kct/wiki/Android-how-tos)
+## Ionic
+
+
