@@ -27,8 +27,23 @@
 
 <https://stackoverflow.com/questions/30327830/excluding-files-from-coverage-when-using-mocha-and-istanbul>
 
-Code coverage with E2E tests
+### Code coverage with E2E tests
+
 https://medium.com/@the1mills/front-end-javascript-test-coverage-with-istanbul-selenium-4b2be44e3e98
+
+https://github.com/ORESoftware/express-istanbul
+
+
+https://github.com/gotwarlost/istanbul-middleware
+https://github.com/gotwarlost/istanbul/issues/132
+
+https://github.com/mahuntington/e2e-istanbul
+
+https://www.jujens.eu/posts/en/2015/Sep/25/code-coverage-istanbul-protractor/
+
+
+https://www.npmjs.com/package/grunt-protractor-coverage
+https://github.com/bennyhat/protractor-istanbul-plugin
 
 ### Run
 
