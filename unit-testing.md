@@ -27,6 +27,9 @@
 
 <https://stackoverflow.com/questions/30327830/excluding-files-from-coverage-when-using-mocha-and-istanbul>
 
+Code coverage with E2E tests
+https://medium.com/@the1mills/front-end-javascript-test-coverage-with-istanbul-selenium-4b2be44e3e98
+
 ### Run
 
 - `npm test`
