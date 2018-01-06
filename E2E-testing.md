@@ -1,3 +1,7 @@
+## how to run
+
+> package.json is the reference
+
 ## Protractor selectors
 
 > [extract and correction from this link](http://luxiyalu.com/protractor-locators-selectors/)
@@ -18,7 +22,7 @@ $$('ul li').get(index)        // select index-th of children
 ```
 
 some other interesting selectors:
-```
+``` javascript
 element(by.model('data'));
 element(by.repeater('cat in pets'));
 element(by.options('c for c in colors'))
@@ -28,3 +32,26 @@ element(by.partialButtonText('Save'));  // part of button text
 element(by.cssContainingText('.pet', 'Dog')) // for selecting this: <li class="pet">Dog</li>
 element(by.deepCss('span'))             // for selecting all level of spans <span><span>x</span></span>
 ```
+
+## links to found a way to do code coverage on E2E tests
+
+### Code coverage with E2E tests
+
+https://medium.com/@the1mills/front-end-javascript-test-coverage-with-istanbul-selenium-4b2be44e3e98
+
+https://github.com/ORESoftware/express-istanbul
+
+
+https://github.com/gotwarlost/istanbul-middleware
+https://github.com/gotwarlost/istanbul/issues/132
+
+https://github.com/mahuntington/e2e-istanbul
+
+https://www.jujens.eu/posts/en/2015/Sep/25/code-coverage-istanbul-protractor/
+
+
+https://www.npmjs.com/package/grunt-protractor-coverage
+https://github.com/bennyhat/protractor-istanbul-plugin
+
+### taking screenshots
+http://blog.ng-book.com/taking-screenshots-with-protractor/
