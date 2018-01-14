@@ -5,6 +5,10 @@
 
 ### Tuto on unit testing
 
+* all topics explained  
+http://angulartestingquickstart.com/#testing-template
+
+
 * Setup tests
 * Basic test component app
 * Basic test Home page  
